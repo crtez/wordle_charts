@@ -18744,5 +18744,19 @@
         "delta": 0.29
       }
     }
+  },
+  {
+    "date": "2026-11-28",
+    "word": "woozy",
+    "guesses": {
+      "today": 5223,
+      "yesterday": 7,
+      "delta": 5216,
+      "proportion": {
+        "today": 0.29,
+        "yesterday": 0.0,
+        "delta": 0.29
+      }
+    }
   }
 ]
