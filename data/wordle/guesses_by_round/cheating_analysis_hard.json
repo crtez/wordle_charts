@@ -18758,5 +18758,19 @@
         "delta": 0.16
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "word": "peony",
+    "guesses": {
+      "today": 500,
+      "yesterday": 76,
+      "delta": 424,
+      "proportion": {
+        "today": 0.22,
+        "yesterday": 0.03,
+        "delta": 0.19
+      }
+    }
   }
 ]
