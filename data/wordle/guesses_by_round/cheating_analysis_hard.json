@@ -18772,5 +18772,19 @@
         "delta": 0.19
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "word": "worth",
+    "guesses": {
+      "today": 571,
+      "yesterday": 100,
+      "delta": 471,
+      "proportion": {
+        "today": 0.26,
+        "yesterday": 0.04,
+        "delta": 0.22
+      }
+    }
   }
 ]
