@@ -18786,5 +18786,19 @@
         "delta": 0.22
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "word": "sauce",
+    "guesses": {
+      "today": 1585,
+      "yesterday": 867,
+      "delta": 718,
+      "proportion": {
+        "today": 0.75,
+        "yesterday": 0.4,
+        "delta": 0.35
+      }
+    }
   }
 ]
