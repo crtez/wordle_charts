@@ -18800,5 +18800,19 @@
         "delta": 0.67
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "word": "dorky",
+    "guesses": {
+      "today": 9237,
+      "yesterday": 37,
+      "delta": 9200,
+      "proportion": {
+        "today": 0.52,
+        "yesterday": 0.0,
+        "delta": 0.52
+      }
+    }
   }
 ]
