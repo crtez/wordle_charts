@@ -18814,5 +18814,33 @@
         "delta": 0.22
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "word": "radar",
+    "guesses": {
+      "today": 603,
+      "yesterday": 0,
+      "delta": 603,
+      "proportion": {
+        "today": 0.28,
+        "yesterday": 0.0,
+        "delta": 0.28
+      }
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "word": "fight",
+    "guesses": {
+      "today": 656,
+      "yesterday": 158,
+      "delta": 498,
+      "proportion": {
+        "today": 0.3,
+        "yesterday": 0.07,
+        "delta": 0.23
+      }
+    }
   }
 ]
