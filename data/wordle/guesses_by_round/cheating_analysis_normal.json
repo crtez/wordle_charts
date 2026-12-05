@@ -18842,5 +18842,19 @@
         "delta": 0.49
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "word": "cress",
+    "guesses": {
+      "today": 4814,
+      "yesterday": 4,
+      "delta": 4810,
+      "proportion": {
+        "today": 0.27,
+        "yesterday": 0.0,
+        "delta": 0.27
+      }
+    }
   }
 ]
