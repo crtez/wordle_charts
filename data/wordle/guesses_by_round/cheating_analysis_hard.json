@@ -18856,5 +18856,19 @@
         "delta": 0.15
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "word": "rally",
+    "guesses": {
+      "today": 388,
+      "yesterday": 1,
+      "delta": 387,
+      "proportion": {
+        "today": 0.17,
+        "yesterday": 0.0,
+        "delta": 0.17
+      }
+    }
   }
 ]
