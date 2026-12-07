@@ -18870,5 +18870,19 @@
         "delta": 0.31
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "word": "diode",
+    "guesses": {
+      "today": 9242,
+      "yesterday": 26,
+      "delta": 9216,
+      "proportion": {
+        "today": 0.52,
+        "yesterday": 0.0,
+        "delta": 0.52
+      }
+    }
   }
 ]
