@@ -18884,5 +18884,19 @@
         "delta": 0.52
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "word": "smoky",
+    "guesses": {
+      "today": 7895,
+      "yesterday": 37,
+      "delta": 7858,
+      "proportion": {
+        "today": 0.44,
+        "yesterday": 0.0,
+        "delta": 0.44
+      }
+    }
   }
 ]
