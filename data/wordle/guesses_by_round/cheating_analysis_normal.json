@@ -18912,5 +18912,19 @@
         "delta": 0.69
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "word": "sappy",
+    "guesses": {
+      "today": 9685,
+      "yesterday": 17,
+      "delta": 9668,
+      "proportion": {
+        "today": 0.54,
+        "yesterday": 0.0,
+        "delta": 0.54
+      }
+    }
   }
 ]
