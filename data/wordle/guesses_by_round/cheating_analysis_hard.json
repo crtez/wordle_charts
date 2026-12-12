@@ -18926,5 +18926,19 @@
         "delta": 0.23
       }
     }
+  },
+  {
+    "date": "2026-12-11",
+    "word": "zilch",
+    "guesses": {
+      "today": 540,
+      "yesterday": 6,
+      "delta": 534,
+      "proportion": {
+        "today": 0.25,
+        "yesterday": 0.0,
+        "delta": 0.25
+      }
+    }
   }
 ]
