@@ -18954,5 +18954,19 @@
         "delta": 0.19
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "word": "remap",
+    "guesses": {
+      "today": 324,
+      "yesterday": 1,
+      "delta": 323,
+      "proportion": {
+        "today": 0.14,
+        "yesterday": 0.0,
+        "delta": 0.14
+      }
+    }
   }
 ]
