@@ -18968,5 +18968,19 @@
         "delta": 0.28
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "word": "vista",
+    "guesses": {
+      "today": 8700,
+      "yesterday": 52,
+      "delta": 8648,
+      "proportion": {
+        "today": 0.49,
+        "yesterday": 0.0,
+        "delta": 0.48
+      }
+    }
   }
 ]
