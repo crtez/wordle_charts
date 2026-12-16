@@ -18996,5 +18996,19 @@
         "delta": 0.52
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "word": "layup",
+    "guesses": {
+      "today": 8088,
+      "yesterday": 17,
+      "delta": 8071,
+      "proportion": {
+        "today": 0.45,
+        "yesterday": 0.0,
+        "delta": 0.45
+      }
+    }
   }
 ]
