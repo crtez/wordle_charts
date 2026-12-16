@@ -18982,5 +18982,19 @@
         "delta": 0.48
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "word": "afire",
+    "guesses": {
+      "today": 9460,
+      "yesterday": 171,
+      "delta": 9289,
+      "proportion": {
+        "today": 0.53,
+        "yesterday": 0.01,
+        "delta": 0.52
+      }
+    }
   }
 ]
