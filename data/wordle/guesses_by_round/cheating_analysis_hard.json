@@ -19010,5 +19010,19 @@
         "delta": 0.2
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "word": "vroom",
+    "guesses": {
+      "today": 447,
+      "yesterday": 0,
+      "delta": 447,
+      "proportion": {
+        "today": 0.2,
+        "yesterday": 0.0,
+        "delta": 0.2
+      }
+    }
   }
 ]
