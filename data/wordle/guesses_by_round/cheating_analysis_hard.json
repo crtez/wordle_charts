@@ -19024,5 +19024,19 @@
         "delta": 0.2
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "word": "tread",
+    "guesses": {
+      "today": 1531,
+      "yesterday": 960,
+      "delta": 571,
+      "proportion": {
+        "today": 0.7,
+        "yesterday": 0.44,
+        "delta": 0.26
+      }
+    }
   }
 ]
