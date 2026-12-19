@@ -19038,5 +19038,19 @@
         "delta": 0.26
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "word": "stuck",
+    "guesses": {
+      "today": 550,
+      "yesterday": 45,
+      "delta": 505,
+      "proportion": {
+        "today": 0.26,
+        "yesterday": 0.02,
+        "delta": 0.24
+      }
+    }
   }
 ]
