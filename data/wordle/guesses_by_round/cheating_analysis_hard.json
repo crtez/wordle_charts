@@ -19052,5 +19052,19 @@
         "delta": 0.24
       }
     }
+  },
+  {
+    "date": "2026-12-20",
+    "word": "nexus",
+    "guesses": {
+      "today": 386,
+      "yesterday": 3,
+      "delta": 383,
+      "proportion": {
+        "today": 0.18,
+        "yesterday": 0.0,
+        "delta": 0.18
+      }
+    }
   }
 ]
