@@ -19066,5 +19066,19 @@
         "delta": 0.18
       }
     }
+  },
+  {
+    "date": "2026-12-21",
+    "word": "flush",
+    "guesses": {
+      "today": 445,
+      "yesterday": 45,
+      "delta": 400,
+      "proportion": {
+        "today": 0.2,
+        "yesterday": 0.02,
+        "delta": 0.18
+      }
+    }
   }
 ]
