@@ -19080,5 +19080,19 @@
         "delta": 0.18
       }
     }
+  },
+  {
+    "date": "2026-12-22",
+    "word": "dozen",
+    "guesses": {
+      "today": 401,
+      "yesterday": 3,
+      "delta": 398,
+      "proportion": {
+        "today": 0.18,
+        "yesterday": 0.0,
+        "delta": 0.18
+      }
+    }
   }
 ]
