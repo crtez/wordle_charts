@@ -19094,5 +19094,19 @@
         "delta": 0.18
       }
     }
+  },
+  {
+    "date": "2026-12-23",
+    "word": "hedge",
+    "guesses": {
+      "today": 427,
+      "yesterday": 6,
+      "delta": 421,
+      "proportion": {
+        "today": 0.19,
+        "yesterday": 0.0,
+        "delta": 0.19
+      }
+    }
   }
 ]
