@@ -19108,5 +19108,19 @@
         "delta": 0.19
       }
     }
+  },
+  {
+    "date": "2026-12-24",
+    "word": "abode",
+    "guesses": {
+      "today": 765,
+      "yesterday": 296,
+      "delta": 469,
+      "proportion": {
+        "today": 0.35,
+        "yesterday": 0.13,
+        "delta": 0.21
+      }
+    }
   }
 ]
