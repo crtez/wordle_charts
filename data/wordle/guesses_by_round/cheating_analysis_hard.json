@@ -19122,5 +19122,19 @@
         "delta": 0.21
       }
     }
+  },
+  {
+    "date": "2026-12-25",
+    "word": "swift",
+    "guesses": {
+      "today": 591,
+      "yesterday": 102,
+      "delta": 489,
+      "proportion": {
+        "today": 0.26,
+        "yesterday": 0.05,
+        "delta": 0.21
+      }
+    }
   }
 ]
