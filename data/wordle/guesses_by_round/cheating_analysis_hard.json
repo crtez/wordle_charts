@@ -19150,5 +19150,19 @@
         "delta": 0.24
       }
     }
+  },
+  {
+    "date": "2026-12-27",
+    "word": "guilt",
+    "guesses": {
+      "today": 470,
+      "yesterday": 56,
+      "delta": 414,
+      "proportion": {
+        "today": 0.22,
+        "yesterday": 0.03,
+        "delta": 0.19
+      }
+    }
   }
 ]
