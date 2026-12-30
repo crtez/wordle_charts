@@ -19192,5 +19192,19 @@
         "delta": 0.28
       }
     }
+  },
+  {
+    "date": "2026-12-30",
+    "word": "timid",
+    "guesses": {
+      "today": 5534,
+      "yesterday": 26,
+      "delta": 5508,
+      "proportion": {
+        "today": 0.31,
+        "yesterday": 0.0,
+        "delta": 0.31
+      }
+    }
   }
 ]
