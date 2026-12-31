@@ -19206,5 +19206,19 @@
         "delta": 0.17
       }
     }
+  },
+  {
+    "date": "2026-12-31",
+    "word": "shiny",
+    "guesses": {
+      "today": 431,
+      "yesterday": 45,
+      "delta": 386,
+      "proportion": {
+        "today": 0.19,
+        "yesterday": 0.02,
+        "delta": 0.17
+      }
+    }
   }
 ]
