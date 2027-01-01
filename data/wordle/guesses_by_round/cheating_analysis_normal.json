@@ -19220,5 +19220,19 @@
         "delta": 0.31
       }
     }
+  },
+  {
+    "date": "2027-01-01",
+    "word": "lyric",
+    "guesses": {
+      "today": 6062,
+      "yesterday": 80,
+      "delta": 5982,
+      "proportion": {
+        "today": 0.34,
+        "yesterday": 0.0,
+        "delta": 0.34
+      }
+    }
   }
 ]
