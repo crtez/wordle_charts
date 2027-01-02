@@ -19234,5 +19234,19 @@
         "delta": 0.34
       }
     }
+  },
+  {
+    "date": "2027-01-02",
+    "word": "corps",
+    "guesses": {
+      "today": 4888,
+      "yesterday": 18,
+      "delta": 4870,
+      "proportion": {
+        "today": 0.27,
+        "yesterday": 0.0,
+        "delta": 0.27
+      }
+    }
   }
 ]
